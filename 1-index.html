@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubhangi Priya</title>
+<meta name="description" content="Shubhangi Priya, first-year B.Tech CSE (AI and ML) student at SRM University AP.">
+<style>
+  :root {
+    --ink: #1a1a1a;
+    --muted: #5f5f5f;
+    --line: #e2e2de;
+    --bg: #fbfbf9;
+    --accent: #2f4f6f;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.62;
+  }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 56px 22px 72px; }
+  header { margin-bottom: 44px; }
+  h1 {
+    font-size: 30px;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+    margin: 0 0 6px;
+    font-weight: 600;
+  }
+  .role { color: var(--muted); margin: 0; font-size: 16px; }
+  h2 {
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 600;
+    margin: 0 0 18px;
+  }
+  section { margin-bottom: 44px; }
+  p { margin: 0 0 16px; }
+  p:last-child { margin-bottom: 0; }
+  .lead { font-size: 18px; }
+  .project { padding: 0 0 22px; margin-bottom: 22px; border-bottom: 1px solid var(--line); }
+  .project:last-child { border-bottom: 0; padding-bottom: 0; margin-bottom: 0; }
+  .project h3 { font-size: 17px; margin: 0 0 4px; font-weight: 600; }
+  .project .meta { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
+  .project p { font-size: 16px; }
+  ul.skills { list-style: none; margin: 0; padding: 0; }
+  ul.skills li {
+    display: flex;
+    gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 16px;
+  }
+  ul.skills li:last-child { border-bottom: 0; }
+  ul.skills .skill { flex: 0 0 132px; font-weight: 600; }
+  ul.skills .level { color: var(--muted); }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(47,79,111,0.3); }
+  a:hover { border-bottom-color: var(--accent); }
+  .contact p { margin-bottom: 10px; }
+  footer { color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
+  @media (max-width: 460px) {
+    body { font-size: 16px; }
+    .wrap { padding: 40px 18px 56px; }
+    h1 { font-size: 26px; }
+    .lead { font-size: 17px; }
+    ul.skills li { display: block; padding: 12px 0; }
+    ul.skills .skill { display: block; margin-bottom: 2px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Shubhangi Priya</h1>
+    <p class="role">First-year B.Tech CSE (AI and ML), SRM University AP</p>
+  </header>
+
+  <section>
+    <p class="lead">I'm a first-year computer science student. This semester I learned C properly and started building with it, after building small websites for clients with AI tools. I want internship work where I learn by building real things, not by watching.</p>
+  </section>
+
+  <section>
+    <h2>Work</h2>
+
+    <div class="project">
+      <h3>Quality assurance report, Zara India mobile site</h3>
+      <p class="meta">Assignment for Toposel, December 2026</p>
+      <p>Tested the whole shopping journey on the mobile site, as a new visitor and as a logged-in user. Wrote up six issues, each with the steps to reproduce, expected and actual result, severity, a screenshot, and a note for the developer. I chose the six a shopper would actually hit, not every small thing I noticed along the way.</p>
+    </div>
+
+    <div class="project">
+      <h3>Quiz program</h3>
+      <p class="meta">C, built this semester</p>
+      <p>A command-line quiz that asks a question, reads the answer, and says whether it's right, showing the correct answer when it isn't. My first version never matched anything, because I compared two strings with <code>==</code>. Getting it working meant learning what <code>strcmp</code> returns, why <code>scanf</code> takes the array itself and not its address, and how to check the read actually succeeded.</p>
+    </div>
+
+    <div class="project">
+      <h3>Caesar cipher tool</h3>
+      <p class="meta">C, on GitHub</p>
+      <p>Encrypts and decrypts text files by a shift the user chooses, taking the filename and the shift as input. My first public repository, and the first program I split across more than one file.</p>
+    </div>
+
+    <div class="project">
+      <h3>Client websites and decks</h3>
+      <p class="meta">Freelance</p>
+      <p>Websites and presentation decks delivered to clients: taking what they needed, building a first version, and then making the changes they asked for until it was something they could use. Mostly built with AI tools, which is part of why I'm learning to write the code myself now.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li><span class="skill">C</span><span class="level">Beginner. One semester, one working program, and a lot of compiler errors I can now read.</span></li>
+      <li><span class="skill">HTML and CSS</span><span class="level">Enough to build and ship a small static page, like this one.</span></li>
+      <li><span class="skill">Git and GitHub</span><span class="level">Basics: committing and uploading my own work.</span></li>
+      <li><span class="skill">Manual testing</span><span class="level">One real end-to-end assignment, the Zara report above. No automation tools yet.</span></li>
+      <li><span class="skill">AI tools</span><span class="level">Daily use for building, design and research.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Also</h2>
+    <p>In 2026 I was on an SRM AP team for the Smart India Hackathon, working on an Indian Railways problem. We got through the institute's internal round, and I did most of the presenting.</p>
+  </section>
+
+  <section class="contact">
+    <h2>Contact</h2>
+    <p><a href="mailto:shubhangii.priya@gmail.com">shubhangii.priya@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/shubhangi-priya-13404742b">linkedin.com/in/shubhangi-priya-13404742b</a></p>
+  </section>
+
+  <footer>Last updated December 2026.</footer>
+
+</div>
+</body>
+</html>
